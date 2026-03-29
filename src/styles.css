@@ -1,0 +1,77 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b1020;
+  --panel: #121a30;
+  --panel-2: #17223f;
+  --text: #eef2ff;
+  --muted: #a9b4d0;
+  --accent: #7c9cff;
+  --accent-2: #59e1b4;
+  --border: rgba(255,255,255,0.08);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: linear-gradient(180deg, #0b1020, #09101d 40%, #060a14);
+  color: var(--text);
+}
+.container {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 40px 0 80px;
+}
+.hero { margin-bottom: 24px; }
+.eyebrow { color: var(--accent-2); text-transform: uppercase; letter-spacing: 0.12em; font-size: 12px; }
+h1,h2,h3,p { margin-top: 0; }
+h1 { font-size: clamp(2.2rem, 5vw, 4rem); margin-bottom: 12px; }
+.subtitle { max-width: 720px; color: var(--muted); font-size: 1.1rem; }
+.panel {
+  background: rgba(18, 26, 48, 0.85);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 24px;
+  margin-top: 20px;
+  backdrop-filter: blur(10px);
+}
+.panel-header { margin-bottom: 16px; }
+.trend-grid, .grid-two {
+  display: grid;
+  gap: 16px;
+}
+.trend-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.grid-two { grid-template-columns: 1fr 1.2fr; }
+.trend-card, .form-card, .output-card {
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 18px;
+}
+.trend-card.top { outline: 2px solid rgba(124,156,255,0.5); }
+.trend-header { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+ul { padding-left: 18px; color: var(--muted); }
+label { display: grid; gap: 8px; margin-bottom: 14px; font-weight: 600; }
+input, select, textarea, button {
+  font: inherit;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+input, select, textarea {
+  background: #0c1428;
+  color: var(--text);
+  padding: 12px 14px;
+}
+button {
+  background: linear-gradient(135deg, var(--accent), #9d7cff);
+  color: white;
+  padding: 12px 16px;
+  cursor: pointer;
+  font-weight: 700;
+}
+.output section { margin-bottom: 18px; }
+.markdown-box { margin-top: 16px; }
+.markdown-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+textarea { width: 100%; min-height: 220px; resize: vertical; }
+@media (max-width: 860px) {
+  .grid-two { grid-template-columns: 1fr; }
+}

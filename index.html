@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agent Brief Builder</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <p class="eyebrow">Daily App Builder · 2026-03-29</p>
+        <h1>Agent Brief Builder</h1>
+        <p class="subtitle">Turn the AI agent workflow trend into a one-day product brief you can actually ship.</p>
+      </header>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Why this trend won</h2>
+          <p>Scored by momentum, one-day buildability, and room for differentiation.</p>
+        </div>
+        <div id="trend-list" class="trend-grid"></div>
+      </section>
+
+      <section class="panel grid-two">
+        <form id="brief-form" class="form-card">
+          <h2>Generate a brief</h2>
+          <label>Target audience<input name="audience" value="solo builders" required /></label>
+          <label>Pain point<input name="pain" value="unclear AI workflow ideas" required /></label>
+          <label>Key inputs<input name="inputs" value="problem statement, user context, and desired output" required /></label>
+          <label>Output format<input name="output" value="a one-day MVP brief" required /></label>
+          <label>Positioning tone<input name="tone" value="sharp and practical" required /></label>
+          <label>Complexity
+            <select name="complexity">
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+            </select>
+          </label>
+          <button type="submit">Generate</button>
+        </form>
+
+        <div class="output-card">
+          <h2>Output</h2>
+          <div id="output" class="output"></div>
+          <div class="markdown-box">
+            <div class="markdown-head">
+              <h3>Markdown</h3>
+              <button id="copy-btn" type="button">Copy markdown</button>
+            </div>
+            <textarea id="markdown" readonly></textarea>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
